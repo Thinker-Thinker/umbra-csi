@@ -9,3 +9,6 @@ sdkconfig.old
 *_events.csv
 *.log
 .vscode/
+
+# local copies of the dataset release and the trained models (published as release assets)
+*.zip
