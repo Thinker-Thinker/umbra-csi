@@ -1,0 +1,4 @@
+# Only read when there is no sdkconfig yet (delete sdkconfig + build/ to re-apply).
+# Both spellings of the CSI option are listed; the one your IDF does not know is ignored.
+CONFIG_ESP_WIFI_CSI_ENABLED=y
+CONFIG_ESP_WIFI_CSI_ENABLE=y

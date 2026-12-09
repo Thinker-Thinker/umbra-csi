@@ -1,0 +1,15 @@
+Item,Quantity per sensing node,Quantity in system,Notes,Cost (NGN)
+ESP32 development board (ESP32-DevKitC type),1,5,"4 sensing nodes + 1 central; 15,000 each",75000
+18650 lithium-ion cell (3.0-4.2 V),1,4,Sensing nodes only,included in power set
+TP4057 lithium-ion charger module,1,4,Charge current set by 1 kOhm PROG resistor,included in power set
+MT3608 boost converter (set to 5 V),1,4,Feeds the ESP32 VIN pin,included in power set
+5 V barrel jack (charging input),1,4,,included in power set
+Schottky diode (reverse-polarity protection on charging input),1,4,,included in power set
+Slide switch,1,4,Recommended position: battery side (see report Section 3.3.2),included in power set
+470 uF electrolytic capacitor (VIN),1,4,"Holds 5 V up during Wi-Fi transmit peaks; 1,000 uF preferred",included in power set
+100 uF + 100 nF capacitors (charging input),1 each,4 each,,included in power set
+LEDs (power + CHRG + STDBY) with 1 kOhm resistors,3,12,,included in power set
+Plastic (ABS) enclosure,1,4,Plastic only - a metal box blocks 2.4 GHz,included in power set
+USB cable,-,1,Central to laptop (921600 baud),included in power set
+Power and packaging set (all items above except the boards),-,1 set,,60000
+Total,,,,135000

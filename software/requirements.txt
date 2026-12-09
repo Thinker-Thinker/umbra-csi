@@ -1,0 +1,5 @@
+numpy
+scikit-learn
+pyserial
+torch          # only for the CNN-LSTM (ml/cnn_lstm.py)
+matplotlib     # only for plots

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/
+sdkconfig
+sdkconfig.old
+*.bin
+*.npz
+*.pkl
+*_events.csv
+*.log
+.vscode/
