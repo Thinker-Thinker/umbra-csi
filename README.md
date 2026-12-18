@@ -71,6 +71,18 @@ cell right or touching 88%. Full results and analysis are in the report (`docs/`
 
 ---
 
+## Submission contents (Department of EEE, University of Ibadan)
+
+| Required item | Where it is |
+|---|---|
+| Schematic diagrams | `hardware/schematic/schematic.pdf` and `schematic.png` (KiCad, revision "FINAL version") |
+| Gerber or similar files for PCB production | No custom PCB was made; see `hardware/pcb/README.md`. Nodes are wired from off-the-shelf modules as drawn in the schematic |
+| Program code | `firmware/` (ESP-IDF, sensing nodes and central) and `software/` (logger, tools, models, live map) |
+| 3D design files | No 3D-printed parts; see `hardware/enclosure/README.md` (off-the-shelf ABS boxes) |
+| Bill of materials and cost estimate | `hardware/BOM.csv` and `hardware/COST_ESTIMATE.md` |
+| Explanation of how the system works | This README (below) and the report in `docs/` |
+| Trained models and datasets | Assets of the [v1.0 release](https://github.com/Thinker-Thinker/umbra-csi/releases/tag/v1.0) |
+
 ## Repository layout
 
 | Folder | Contents |
@@ -81,7 +93,7 @@ cell right or touching 88%. Full results and analysis are in the report (`docs/`
 | `software/tools/` | Logger with phone tap pad, frame decoder, link-quality analysis, alignment, merge and cut tools |
 | `software/ml/` | Dataset builder, models, experiments, live-system trainer and the live heat map |
 | `hardware/schematic/` | Final KiCad schematic (PDF and PNG) |
-| `hardware/BOM.csv` | Bill of materials and cost |
+| `hardware/BOM.csv`, `hardware/COST_ESTIMATE.md` | Bill of materials and itemised cost estimate |
 | `hardware/pcb/`, `hardware/enclosure/` | Why there are no Gerber or 3D files (off-the-shelf modules and boxes) |
 | `docs/` | Project report (Word), defence slides, figures |
 | `data/` | How to obtain and build the dataset |
